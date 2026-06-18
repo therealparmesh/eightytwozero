@@ -1,0 +1,11 @@
+included:
+  - Sources/EightyTwoZero
+  - Tests/EightyTwoZeroTests
+
+excluded:
+  - .derivedData-device
+  - .derivedData-eightytwozero
+  - distribution/build
+
+strict: true
+reporter: xcode

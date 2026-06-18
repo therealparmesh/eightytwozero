@@ -1,0 +1,55 @@
+name: EightyTwoZero
+options:
+  bundleIdPrefix: com.parmscript
+  deploymentTarget:
+    iOS: "26.5"
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "26.5"
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: 7654L3CX5L
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    VERSIONING_SYSTEM: apple-generic
+targets:
+  EightyTwoZero:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.5"
+    sources:
+      - path: Sources/EightyTwoZero
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.parmscript.eightytwozero
+        PRODUCT_NAME: EightyTwoZero
+        INFOPLIST_FILE: Sources/EightyTwoZero/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      configs:
+        Release:
+          DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+          SWIFT_COMPILATION_MODE: wholemodule
+    scheme:
+      testTargets:
+        - EightyTwoZeroTests
+  EightyTwoZeroTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "26.5"
+    sources:
+      - path: Tests/EightyTwoZeroTests
+      - path: Resources
+        buildPhase: resources
+    dependencies:
+      - target: EightyTwoZero
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.parmscript.eightytwozero.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"

@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		020436B92D93C9DCA9851704 /* PlayerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28E6D57E854EC561679D9909 /* PlayerStore.swift */; };
+		0304167E9D4C11B5A9441A26 /* ModeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D83F1238FA944D4A9B4FE8A4 /* ModeSelectionView.swift */; };
+		03AAA2CAE9E51791BF627864 /* GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF2724B0BA1EB1BB0DE4CF4 /* GameSession.swift */; };
+		05EFD5A394AC5A40DC99AEEE /* BasketballModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E58594D7D07EF39EA1AC57 /* BasketballModels.swift */; };
+		26AAB74033A83A44314F9EB0 /* LineupBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 482C428A3E315EEF1C6AD984 /* LineupBoard.swift */; };
+		31F74FAE69CCB96CC2BC1573 /* players_flat.json in Resources */ = {isa = PBXBuildFile; fileRef = 48F75F29FDA0A892D1497BD1 /* players_flat.json */; };
+		3FE7A149EEC76EA6E3AB8217 /* GameShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B73A2CCF9C4977093B42472 /* GameShell.swift */; };
+		4BC6432EB13CBF1E65F215CA /* TokyoNightTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FFFF70CCB29D3C6C165D3F3 /* TokyoNightTheme.swift */; };
+		51A16BF26C1252015AA3BDF7 /* DraftDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6516DBAAC5670F06D60FF0EB /* DraftDashboardView.swift */; };
+		5845C969193BF4240836DA5E /* PlayerBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6541095F7CD5CC210269CA /* PlayerBrowser.swift */; };
+		59614C5D2943840C29A3790B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7B5DCC995E73D8FEC2EBEB00 /* PrivacyInfo.xcprivacy */; };
+		5C9799716EAFA0C27D13946C /* GameRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44D070BB441F9B558B2500A4 /* GameRules.swift */; };
+		60411942F074469B9EAEF5B9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 54D6744DBB847AEE970B4F02 /* Assets.xcassets */; };
+		7B6313C42482E7A0780A210F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 54D6744DBB847AEE970B4F02 /* Assets.xcassets */; };
+		7C8D76B7835802D2C388B1F4 /* HowToPlaySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD39E5BF4AFE2743DADC105 /* HowToPlaySheet.swift */; };
+		81AD225531E3DA207300CC13 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8B85A5BBE683323AAAE9CDD /* RootView.swift */; };
+		96AEFBD744B7B2AF9F76C00E /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFCFBAC58CC898DE6FE2A479 /* ResultView.swift */; };
+		A92D4352E7B10D3BAB7BF1CD /* EightyTwoZeroTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89431C3C16CFF36BC43BF157 /* EightyTwoZeroTests.swift */; };
+		B49EB746AA643B3468925D35 /* EightyTwoZeroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70EA5B23E0174E2D7C616247 /* EightyTwoZeroApp.swift */; };
+		C28953928A87FDC4B4B8418A /* players_flat.json in Resources */ = {isa = PBXBuildFile; fileRef = 48F75F29FDA0A892D1497BD1 /* players_flat.json */; };
+		CFD67287F983EF06BDCB4361 /* TeamPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 084203CC000EEBEE9B9FED13 /* TeamPalette.swift */; };
+		DD59A6B258FCEB02BA7923CF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7B5DCC995E73D8FEC2EBEB00 /* PrivacyInfo.xcprivacy */; };
+		F6FF5A8B06F79A07695F995E /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F8257A0DD0A5B255BF59885 /* SettingsSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FE286E1224712BE8D460D176 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 568ECCFAAE20FE70685F5687 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B90674A75F7461CFCC8D0166;
+			remoteInfo = EightyTwoZero;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		084203CC000EEBEE9B9FED13 /* TeamPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TeamPalette.swift; sourceTree = "<group>"; };
+		0BF2724B0BA1EB1BB0DE4CF4 /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSession.swift; sourceTree = "<group>"; };
+		0F6541095F7CD5CC210269CA /* PlayerBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBrowser.swift; sourceTree = "<group>"; };
+		28E6D57E854EC561679D9909 /* PlayerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerStore.swift; sourceTree = "<group>"; };
+		2FFFF70CCB29D3C6C165D3F3 /* TokyoNightTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokyoNightTheme.swift; sourceTree = "<group>"; };
+		44D070BB441F9B558B2500A4 /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
+		482C428A3E315EEF1C6AD984 /* LineupBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineupBoard.swift; sourceTree = "<group>"; };
+		48F75F29FDA0A892D1497BD1 /* players_flat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = players_flat.json; sourceTree = "<group>"; };
+		4F8257A0DD0A5B255BF59885 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
+		54D6744DBB847AEE970B4F02 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6516DBAAC5670F06D60FF0EB /* DraftDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DraftDashboardView.swift; sourceTree = "<group>"; };
+		65D1A6B035732960CF303428 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		70EA5B23E0174E2D7C616247 /* EightyTwoZeroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EightyTwoZeroApp.swift; sourceTree = "<group>"; };
+		7845AC73ABFDB53AE48440D7 /* EightyTwoZero.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EightyTwoZero.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B5DCC995E73D8FEC2EBEB00 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7DD39E5BF4AFE2743DADC105 /* HowToPlaySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlaySheet.swift; sourceTree = "<group>"; };
+		89431C3C16CFF36BC43BF157 /* EightyTwoZeroTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EightyTwoZeroTests.swift; sourceTree = "<group>"; };
+		8B73A2CCF9C4977093B42472 /* GameShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameShell.swift; sourceTree = "<group>"; };
+		A5D77BE4BE02419A5701DBAC /* EightyTwoZeroTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EightyTwoZeroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8B85A5BBE683323AAAE9CDD /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BFCFBAC58CC898DE6FE2A479 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		D83F1238FA944D4A9B4FE8A4 /* ModeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectionView.swift; sourceTree = "<group>"; };
+		F7E58594D7D07EF39EA1AC57 /* BasketballModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasketballModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		097A0F87F692ED844240B668 /* EightyTwoZero */ = {
+			isa = PBXGroup;
+			children = (
+				70EA5B23E0174E2D7C616247 /* EightyTwoZeroApp.swift */,
+				65D1A6B035732960CF303428 /* Info.plist */,
+				8F042B250DC7EC08E2FCA20F /* Data */,
+				BFBB963DB3FB3074EE997852 /* Engine */,
+				4283EA17B8985B8662C934E3 /* Models */,
+				86332ED0C7CCCC90730EFD92 /* Theme */,
+				2C69D679C055C25EF41DDCB7 /* Views */,
+			);
+			name = EightyTwoZero;
+			path = Sources/EightyTwoZero;
+			sourceTree = "<group>";
+		};
+		1D744EF54F66885C805E5D48 = {
+			isa = PBXGroup;
+			children = (
+				097A0F87F692ED844240B668 /* EightyTwoZero */,
+				7D37B2EDF824AB637165DF35 /* EightyTwoZeroTests */,
+				5A96F48B24E991AA6AC4F5EC /* Resources */,
+				B587EB389B06F9BC2601AE95 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2C69D679C055C25EF41DDCB7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6516DBAAC5670F06D60FF0EB /* DraftDashboardView.swift */,
+				8B73A2CCF9C4977093B42472 /* GameShell.swift */,
+				7DD39E5BF4AFE2743DADC105 /* HowToPlaySheet.swift */,
+				482C428A3E315EEF1C6AD984 /* LineupBoard.swift */,
+				D83F1238FA944D4A9B4FE8A4 /* ModeSelectionView.swift */,
+				0F6541095F7CD5CC210269CA /* PlayerBrowser.swift */,
+				BFCFBAC58CC898DE6FE2A479 /* ResultView.swift */,
+				A8B85A5BBE683323AAAE9CDD /* RootView.swift */,
+				4F8257A0DD0A5B255BF59885 /* SettingsSheet.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4283EA17B8985B8662C934E3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F7E58594D7D07EF39EA1AC57 /* BasketballModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5A96F48B24E991AA6AC4F5EC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				54D6744DBB847AEE970B4F02 /* Assets.xcassets */,
+				48F75F29FDA0A892D1497BD1 /* players_flat.json */,
+				7B5DCC995E73D8FEC2EBEB00 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7D37B2EDF824AB637165DF35 /* EightyTwoZeroTests */ = {
+			isa = PBXGroup;
+			children = (
+				89431C3C16CFF36BC43BF157 /* EightyTwoZeroTests.swift */,
+			);
+			name = EightyTwoZeroTests;
+			path = Tests/EightyTwoZeroTests;
+			sourceTree = "<group>";
+		};
+		86332ED0C7CCCC90730EFD92 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				084203CC000EEBEE9B9FED13 /* TeamPalette.swift */,
+				2FFFF70CCB29D3C6C165D3F3 /* TokyoNightTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		8F042B250DC7EC08E2FCA20F /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				28E6D57E854EC561679D9909 /* PlayerStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		B587EB389B06F9BC2601AE95 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7845AC73ABFDB53AE48440D7 /* EightyTwoZero.app */,
+				A5D77BE4BE02419A5701DBAC /* EightyTwoZeroTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BFBB963DB3FB3074EE997852 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				44D070BB441F9B558B2500A4 /* GameRules.swift */,
+				0BF2724B0BA1EB1BB0DE4CF4 /* GameSession.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B90674A75F7461CFCC8D0166 /* EightyTwoZero */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B097026C725891F8BBA69E54 /* Build configuration list for PBXNativeTarget "EightyTwoZero" */;
+			buildPhases = (
+				58A6A0641CA9B5C74183F399 /* Sources */,
+				4C7BF8840CCC3B39AC17DFB0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EightyTwoZero;
+			packageProductDependencies = (
+			);
+			productName = EightyTwoZero;
+			productReference = 7845AC73ABFDB53AE48440D7 /* EightyTwoZero.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D3C7559995C37532E561720B /* EightyTwoZeroTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAAA28D1008143556EEED63F /* Build configuration list for PBXNativeTarget "EightyTwoZeroTests" */;
+			buildPhases = (
+				88B5B5033826FAF0EDD41BDB /* Sources */,
+				DBEBD96AA728A6FD181AB21A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6337C989302BF03B1D7A4571 /* PBXTargetDependency */,
+			);
+			name = EightyTwoZeroTests;
+			packageProductDependencies = (
+			);
+			productName = EightyTwoZeroTests;
+			productReference = A5D77BE4BE02419A5701DBAC /* EightyTwoZeroTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		568ECCFAAE20FE70685F5687 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B90674A75F7461CFCC8D0166 = {
+						DevelopmentTeam = 7654L3CX5L;
+						ProvisioningStyle = Automatic;
+					};
+					D3C7559995C37532E561720B = {
+						DevelopmentTeam = 7654L3CX5L;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 725A4AF95C4FBCA9F024CE6C /* Build configuration list for PBXProject "EightyTwoZero" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1D744EF54F66885C805E5D48;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B90674A75F7461CFCC8D0166 /* EightyTwoZero */,
+				D3C7559995C37532E561720B /* EightyTwoZeroTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C7BF8840CCC3B39AC17DFB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60411942F074469B9EAEF5B9 /* Assets.xcassets in Resources */,
+				DD59A6B258FCEB02BA7923CF /* PrivacyInfo.xcprivacy in Resources */,
+				C28953928A87FDC4B4B8418A /* players_flat.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBEBD96AA728A6FD181AB21A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B6313C42482E7A0780A210F /* Assets.xcassets in Resources */,
+				59614C5D2943840C29A3790B /* PrivacyInfo.xcprivacy in Resources */,
+				31F74FAE69CCB96CC2BC1573 /* players_flat.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		58A6A0641CA9B5C74183F399 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05EFD5A394AC5A40DC99AEEE /* BasketballModels.swift in Sources */,
+				51A16BF26C1252015AA3BDF7 /* DraftDashboardView.swift in Sources */,
+				B49EB746AA643B3468925D35 /* EightyTwoZeroApp.swift in Sources */,
+				5C9799716EAFA0C27D13946C /* GameRules.swift in Sources */,
+				03AAA2CAE9E51791BF627864 /* GameSession.swift in Sources */,
+				3FE7A149EEC76EA6E3AB8217 /* GameShell.swift in Sources */,
+				7C8D76B7835802D2C388B1F4 /* HowToPlaySheet.swift in Sources */,
+				26AAB74033A83A44314F9EB0 /* LineupBoard.swift in Sources */,
+				0304167E9D4C11B5A9441A26 /* ModeSelectionView.swift in Sources */,
+				5845C969193BF4240836DA5E /* PlayerBrowser.swift in Sources */,
+				020436B92D93C9DCA9851704 /* PlayerStore.swift in Sources */,
+				96AEFBD744B7B2AF9F76C00E /* ResultView.swift in Sources */,
+				81AD225531E3DA207300CC13 /* RootView.swift in Sources */,
+				F6FF5A8B06F79A07695F995E /* SettingsSheet.swift in Sources */,
+				CFD67287F983EF06BDCB4361 /* TeamPalette.swift in Sources */,
+				4BC6432EB13CBF1E65F215CA /* TokyoNightTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88B5B5033826FAF0EDD41BDB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A92D4352E7B10D3BAB7BF1CD /* EightyTwoZeroTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6337C989302BF03B1D7A4571 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B90674A75F7461CFCC8D0166 /* EightyTwoZero */;
+			targetProxy = FE286E1224712BE8D460D176 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		051826AC89943851351F35E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parmscript.eightytwozero.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EightyTwoZero.app/EightyTwoZero";
+			};
+			name = Release;
+		};
+		341095A1F081E449182F64E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7654L3CX5L;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		80ADF791CDAF45A59668AE63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7654L3CX5L;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		B19585A098028BA866B05604 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/EightyTwoZero/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parmscript.eightytwozero;
+				PRODUCT_NAME = EightyTwoZero;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D5193F063F4DF752F3CA5E26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/EightyTwoZero/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parmscript.eightytwozero;
+				PRODUCT_NAME = EightyTwoZero;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DD55F2ED0CD1F32A981F0E93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.parmscript.eightytwozero.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EightyTwoZero.app/EightyTwoZero";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		725A4AF95C4FBCA9F024CE6C /* Build configuration list for PBXProject "EightyTwoZero" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				341095A1F081E449182F64E7 /* Debug */,
+				80ADF791CDAF45A59668AE63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B097026C725891F8BBA69E54 /* Build configuration list for PBXNativeTarget "EightyTwoZero" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B19585A098028BA866B05604 /* Debug */,
+				D5193F063F4DF752F3CA5E26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAAA28D1008143556EEED63F /* Build configuration list for PBXNativeTarget "EightyTwoZeroTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD55F2ED0CD1F32A981F0E93 /* Debug */,
+				051826AC89943851351F35E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 568ECCFAAE20FE70685F5687 /* Project object */;
+}
